@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yassine-aounallah-b04a1239a/"><img src="https://img.shields.io/badge/LinkedIn-Yassine%20Aounallah-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="assets/CV_Yassine_Aounallah.pdf"><img src="https://img.shields.io/badge/CV-T%C3%A9l%C3%A9charger%20(PDF)-FF7A00?logo=readthedocs&logoColor=white" alt="Télécharger mon CV"></a>
   <img src="https://img.shields.io/badge/Full--Stack-Java%20%C2%B7%20TypeScript%20%C2%B7%20Python-FF7A00" alt="Full-Stack">
   <img src="https://img.shields.io/badge/Mobile-Android%20%C2%B7%20Flutter-3DDC84?logo=android&logoColor=white" alt="Mobile">
 </p>
@@ -63,4 +64,4 @@ Je suis développeur Full-Stack et IA, en stage. Je travaille surtout en Java (S
 
 ## Me contacter
 
-Pour un stage, un projet ou une question sur l'un de ces dépôts, écrivez-moi sur [LinkedIn](https://www.linkedin.com/in/yassine-aounallah-b04a1239a/).
+Pour un stage, un projet ou une question sur l'un de ces dépôts, écrivez-moi sur [LinkedIn](https://www.linkedin.com/in/yassine-aounallah-b04a1239a/). Mon CV est disponible ici : [CV_Yassine_Aounallah.pdf](assets/CV_Yassine_Aounallah.pdf).
