@@ -24,7 +24,7 @@ Java 17 · Firebase · ML Kit · Gemini · Cloudflare Workers · Material 3
 | Projet | Ce que c'est | Technologies |
 |---|---|---|
 | [yassine-spring-cloud](https://github.com/Yas-sin-e/yassine-spring-cloud) | Microservices pas à pas : Eureka, API Gateway, Config Server, Docker, MySQL, avec un rapport qualité et sécurité | Java, Spring Cloud, Docker |
-| [saprk_mlib](https://github.com/Yas-sin-e/saprk_mlib) | Étude de cas Big Data : prédire le prix des logements (California Housing) avec une régression linéaire et un Random Forest | PySpark, Spark MLlib |
+| [spark-mllib](https://github.com/Yas-sin-e/spark-mllib) | Étude de cas Big Data : prédire le prix des logements (California Housing) avec une régression linéaire et un Random Forest | PySpark, Spark MLlib |
 | [forma3d-kit](https://github.com/Yas-sin-e/forma3d-kit) | Module 3D intégrable dans un site : une API à clé et un widget qui affiche les modèles | Python, Docker |
 | [fast_api](https://github.com/Yas-sin-e/fast_api) | API de détection de langue avec un modèle Hugging Face, mode simulé et tests | Python, FastAPI |
 | [flutter](https://github.com/Yas-sin-e/flutter) | Application Flutter avec authentification, connectée à une API REST Spring Boot | Flutter, Spring Boot |
